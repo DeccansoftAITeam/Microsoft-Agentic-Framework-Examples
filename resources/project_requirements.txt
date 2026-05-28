@@ -1,0 +1,11 @@
+Project: CustomerCare AI — Conversational Support Agent
+Use case: Handle Tier-1 customer support queries 24/7
+
+Requirements:
+- Response latency < 2 seconds (P95)
+- Context window: at least 32K tokens (long support histories)
+- Languages: English, Hindi, Arabic
+- Expected volume: 500,000 input tokens/day, 150,000 output tokens/day
+- Budget ceiling: $1,500/month for API costs
+- Data residency: data must stay within Azure (compliance requirement)
+- Fine-tuning: must support fine-tuning for domain adaptation

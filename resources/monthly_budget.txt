@@ -1,0 +1,12 @@
+CONFIDENTIAL — AI API Budget Allocation (FY2025)
+
+Team: CustomerCare AI
+Approved monthly budget: $1,500 USD
+
+Current allocations:
+- Development/testing: $200/month
+- Production API calls: $1,200/month
+- Reserved buffer (overages): $100/month
+
+Last reviewed: March 2025
+Approver: Head of Engineering
